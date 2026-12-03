@@ -33,7 +33,7 @@ Start with `/web-design` in a project. On first run it sets up a `PRODUCT.md` de
 Clone the repo, then make each skill folder visible to your agent. Linking (instead of copying) keeps them updatable with `git pull`.
 
 ```bash
-git clone https://github.com/<you>/web-design-skills.git
+git clone https://github.com/saadtahir-dev/web-design-skills.git
 cd web-design-skills
 ```
 
