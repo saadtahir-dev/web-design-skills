@@ -1,0 +1,4 @@
+interface:
+  display_name: Web Design
+  short_description: Use when designing, redesigning, critiquing, auditing or polishing a website or frontend...
+  default_prompt: Use web-design to redesign, critique, audit, or polish this frontend.

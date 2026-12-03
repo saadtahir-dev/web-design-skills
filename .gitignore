@@ -1,0 +1,12 @@
+# Working files, not part of the collection
+CURSOR-MERGE-PROMPT.md
+_archive/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Local runtime state some scripts write into a project
+.impeccable/
+node_modules/
+.env
